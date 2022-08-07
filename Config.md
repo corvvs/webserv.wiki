@@ -49,7 +49,7 @@ exec_delete | DELETEメソッドでファイル削除するか | `off` | locatio
 -- | -- | --
 http | HTTPサーバーの設定 |
 server | バーチャルサーバーの設定 | http
-location | パスごとの設定 | http, location
+location | パスごとの設定 | server, location
 limit_except | 許可するHTTPメソッドの設定 | location
 
 ## 実装について
